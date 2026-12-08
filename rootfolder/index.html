@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Master Jaravata | Portfolio</title>
+  <meta name="description" content="BSIT student building toward a career in networking and systems administration, with hands-on full-stack project experience along the way." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <canvas id="heroParticles" class="hero-particles" aria-hidden="true"></canvas>
+
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="logo"><img src="assets/images/logo/logo.svg" alt="MJ" /></a>
+
+      <span class="status-pill"><span class="status-dot"></span>Available for Internship</span>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#focus" class="nav-link">Focus</a>
+        <a href="#path" class="nav-link">Path</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn-primary btn-small nav-cta-btn">Let's Talk</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="home" class="hero">
+      <div class="hero-mobile">
+        <div class="hero-mobile-avatar">
+          <img src="assets/images/profile.png" alt="Master Guilliver F. Jaravata" />
+        </div>
+
+        <span class="status-pill hero-mobile-pill"><span class="status-dot"></span>Available for Internship</span>
+
+        <h1 class="hero-mobile-name"><span class="hero-name-outline">Master</span> Jaravata</h1>
+
+        <h2 class="hero-tagline">BSIT Student <span class="accent">/</span> Aspiring Network &amp; Systems Administrator</h2>
+
+        <div class="hero-flank-actions hero-mobile-actions">
+          <a href="#work" class="btn btn-primary">View Projects <span class="arrow">&#8599;</span></a>
+          <a href="assets/Jaravata_CV_updated.pdf" class="btn btn-outline" download="Jaravata_CV_updated.pdf">Download CV</a>
+        </div>
+
+        <div class="hero-mobile-socials">
+          <a href="https://github.com/cdwthmstr" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.27 5.69.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
+          </a>
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mjaravata.work@gmail.com" target="_blank" rel="noopener" class="social-icon" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3.5 6 8.5 6.5L20.5 6"/></svg>
+          </a>
+        </div>
+
+        <div class="hero-mobile-divider"></div>
+
+        <p class="hero-text">
+          I've shifted my focus to learning how to use AI tools well, building an efficient workflow
+          instead of just prompting at random. What I actually want is a career in networking and
+          systems administration, less about the code, more about the hardware, the cabling, the
+          infrastructure that keeps things running. Along the way, I led my capstone team through
+          designing and shipping a real full-stack system, leaning heavily on AI-assisted development,
+          which taught me a lot about defining requirements, testing, and iterating on real feedback.
+        </p>
+      </div>
+
+      <div class="hero-name-outer">
+        <div class="hero-name-wrap reveal">
+          <h1 class="hero-name-big"><span class="hero-name-outline">Master</span> Jaravata</h1>
+        </div>
+
+        <div class="hero-flank reveal">
+          <div class="hero-flank-left">
+            <h2 class="hero-tagline">BSIT Student <span class="accent">/</span> Aspiring Network &amp; Systems Administrator</h2>
+
+            <div class="hero-flank-actions">
+              <a href="#work" class="btn btn-primary">View Projects <span class="arrow">&#8599;</span></a>
+              <a href="assets/Jaravata_CV_updated.pdf" class="btn btn-outline" download="Jaravata_CV_updated.pdf">Download CV</a>
+            </div>
+
+            <p class="hero-text">
+              I've shifted my focus to learning how to use AI tools well, building an efficient workflow
+              instead of just prompting at random. What I actually want is a career in networking and
+              systems administration, less about the code, more about the hardware, the cabling, the
+              infrastructure that keeps things running. Along the way, I led my capstone team through
+              designing and shipping a real full-stack system, leaning heavily on AI-assisted development,
+              which taught me a lot about defining requirements, testing, and iterating on real feedback.
+            </p>
+          </div>
+
+          <img src="assets/images/profile.png" alt="Master Guilliver F. Jaravata" class="hero-photo" />
+
+          <div class="hero-flank-right">
+            <a href="https://github.com/cdwthmstr" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.27 5.69.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mjaravata.work@gmail.com" target="_blank" rel="noopener" class="social-icon" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3.5 6 8.5 6.5L20.5 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section work-section">
+      <span class="watermark-text reveal">WORK</span>
+      <div class="container">
+        <div class="work-header reveal">
+          <div>
+            <p class="section-eyebrow">/Selected Work</p>
+            <h2 class="section-title">Projects</h2>
+          </div>
+          <a href="https://github.com/cdwthmstr" target="_blank" rel="noopener" class="view-all-link">View GitHub Profile <span class="arrow">&#8599;</span></a>
+        </div>
+
+        <div class="work-filters filter-group reveal" data-target=".work-card">
+          <button class="filter-tab active" data-filter="all">All</button>
+          <button class="filter-tab" data-filter="capstone">Capstone</button>
+          <button class="filter-tab" data-filter="coursework">Coursework</button>
+        </div>
+
+        <div class="work-grid reveal" id="workGrid">
+          <a href="#capstone-detail" class="work-card" data-category="capstone">
+            <div class="work-thumb">
+              <img src="assets/images/projects/brgy/dashboard.png" alt="Barangay San Roque Family Tree System dashboard" loading="lazy" />
+            </div>
+            <h3 class="work-title">Barangay San Roque Family Tree System</h3>
+            <p class="work-subtitle">Household profiling, verification &amp; analytics</p>
+            <div class="tag-row">
+              <span class="tag tag-sm">Capstone</span>
+              <img src="https://skillicons.dev/icons?i=react,vite,mui,nodejs,express,postgres,sequelize" alt="React, Vite, MUI, Node.js, Express, PostgreSQL, Sequelize" title="React, Vite, MUI, Node.js, Express, PostgreSQL, Sequelize" class="tech-icons" />
+            </div>
+          </a>
+
+          <a href="https://github.com/cdwthmstr/rentify-rent-app-cc106" target="_blank" rel="noopener" class="work-card" data-category="coursework">
+            <div class="work-thumb">
+              <img src="assets/images/projects/thumbs/rentify.png" alt="Rentify landing page" loading="lazy" />
+            </div>
+            <h3 class="work-title">Rentify</h3>
+            <p class="work-subtitle">Peer-to-peer rental platform concept</p>
+            <div class="tag-row">
+              <span class="tag tag-sm">Coursework</span>
+              <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JS" title="HTML, CSS, JS" class="tech-icons" />
+            </div>
+          </a>
+
+          <a href="https://github.com/cdwthmstr/jcm-inv-pos-system-ipt102" target="_blank" rel="noopener" class="work-card" data-category="coursework">
+            <div class="work-thumb">
+              <img src="assets/images/projects/thumbs/pos.png" alt="JCM Inventory POS System dashboard" loading="lazy" />
+            </div>
+            <h3 class="work-title">JCM Inventory POS System</h3>
+            <p class="work-subtitle">Point-of-sale &amp; inventory dashboard</p>
+            <div class="tag-row">
+              <span class="tag tag-sm">Coursework</span>
+              <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JS" title="HTML, CSS, JS" class="tech-icons" />
+            </div>
+          </a>
+
+          <a href="https://github.com/cdwthmstr/personal-webpage-ws101" target="_blank" rel="noopener" class="work-card" data-category="coursework">
+            <div class="work-thumb">
+              <img src="assets/images/projects/thumbs/ws101.png" alt="Personal webpage from WS101" loading="lazy" />
+            </div>
+            <h3 class="work-title">Personal Webpage</h3>
+            <p class="work-subtitle">Early profile page, networking-focused</p>
+            <div class="tag-row">
+              <span class="tag tag-sm">Coursework</span>
+              <img src="https://skillicons.dev/icons?i=html,css" alt="HTML, CSS" title="HTML, CSS" class="tech-icons" />
+            </div>
+          </a>
+        </div>
+
+        <article class="glass-card project-card-flagship reveal" id="capstone-detail">
+          <div class="project-header">
+            <div>
+              <h3 class="project-title">Barangay San Roque Family Tree System</h3>
+              <p class="project-subtitle">BSIT Capstone Project &middot; Team ERROR 404</p>
+            </div>
+            <span class="project-badge">Flagship</span>
+          </div>
+
+          <p class="project-desc">
+            Most barangays still track households on Excel sheets and paper folders. This system was built
+            to replace that with a real database, an interactive family tree, and live analytics, made for
+            actual day-to-day barangay use, pending the barangay's approval to go live.
+          </p>
+
+          <ul class="feature-chip-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 4l8 7.5"/><path d="M6 10v9h12v-9"/></svg>
+              Household &amp; resident management
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v4M12 11 5 17M12 11l7 6"/></svg>
+              Interactive family tree with cycle detection
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+              Verification &amp; duplicate detection
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V12M12 20V4M20 20v-7"/></svg>
+              Filterable analytics dashboards
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/><path d="M9.5 14l1.8 1.8L15 12"/></svg>
+              Self-registration &amp; certificate requests
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+              Role-based access &amp; audit log
+            </li>
+          </ul>
+
+          <div class="tag-row tech-icon-row">
+            <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" class="tech-icons" />
+            <img src="https://skillicons.dev/icons?i=vite" alt="Vite" title="Vite" class="tech-icons" />
+            <img src="https://skillicons.dev/icons?i=mui" alt="MUI" title="MUI" class="tech-icons" />
+            <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" class="tech-icons" />
+            <img src="https://skillicons.dev/icons?i=express" alt="Express" title="Express" class="tech-icons" />
+            <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" class="tech-icons" />
+            <img src="https://skillicons.dev/icons?i=sequelize" alt="Sequelize" title="Sequelize" class="tech-icons" />
+            <span class="tech-chip" title="JWT Auth"><img src="https://cdn.simpleicons.org/jsonwebtokens/f5ece5" alt="JWT Auth" /></span>
+          </div>
+
+          <div class="screenshot-grid" id="screenshotGrid">
+            <button class="screenshot-thumb team-highlight-thumb" data-full="assets/images/team/pre-oral-1.jpg">
+              <img src="assets/images/team/pre-oral-1.jpg" alt="Pre-oral defense" loading="lazy" />
+              <span>Pre-Oral Defense</span>
+            </button>
+            <button class="screenshot-thumb team-highlight-thumb" data-full="assets/images/team/final-defense-1.jpg">
+              <img src="assets/images/team/final-defense-1.jpg" alt="Final defense" loading="lazy" />
+              <span>Final Defense</span>
+            </button>
+            <button class="screenshot-thumb team-highlight-thumb" data-full="assets/images/team/client-meeting-1.jpg">
+              <img src="assets/images/team/client-meeting-1.jpg" alt="Client meeting with barangay staff" loading="lazy" />
+              <span>Client Meeting</span>
+            </button>
+            <button class="screenshot-thumb team-highlight-thumb" data-full="assets/images/team/software-acceptance-1.jpg">
+              <img src="assets/images/team/software-acceptance-1.jpg" alt="Software acceptance" loading="lazy" />
+              <span>Software Acceptance</span>
+            </button>
+          </div>
+
+          <p class="project-note">
+            Full source is private, built and tested with real (and sample) barangay resident data on
+            Railway (backend) and Vercel (frontend). Actual rollout is still pending the barangay's
+            approval. The links below go to a public preview repo and two selected code excerpts.
+          </p>
+
+          <div class="project-links">
+            <button type="button" class="btn btn-primary btn-small video-trigger" data-video="https://raw.githubusercontent.com/cdwthmstr/brgy-san-roque-system-preview/main/docs/videos/demo-full.mp4">Watch Demo</button>
+            <a href="https://github.com/cdwthmstr/brgy-san-roque-system-preview" target="_blank" rel="noopener" class="btn btn-outline btn-small">Preview &amp; Screenshots</a>
+            <a href="https://github.com/cdwthmstr/brgy-san-roque-code-excerpts" target="_blank" rel="noopener" class="btn btn-outline btn-small">Code Excerpts</a>
+            <button type="button" class="btn btn-outline btn-small team-trigger" id="teamCreditBtn">
+              <img src="assets/images/logo/error-404/team-logo-transparent.png" alt="Team ERROR 404 mascot" class="team-avatar" />
+              Team ERROR 404
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="focus" class="section focus-section">
+      <span class="watermark-text reveal">FOCUS</span>
+      <div class="container">
+        <p class="section-eyebrow reveal">/Focus Areas</p>
+        <h2 class="section-title reveal">Where I'm Headed</h2>
+
+        <div class="accordion reveal" id="accordion">
+          <div class="accordion-item open">
+            <button class="accordion-header">
+              <span class="accordion-title">Networking &amp; Systems Administration</span>
+              <span class="accordion-icon">&times;</span>
+            </button>
+            <div class="accordion-body">
+              <p>The field I'm actually building toward. Still learning, but I already have a working
+              grasp of Cisco Packet Tracer, TCP/IP fundamentals, Linux and Windows server administration,
+              and hardware troubleshooting, and I keep upskilling from here.</p>
+              <div class="tag-row">
+                <span class="tag tag-sm">Cisco Packet Tracer</span>
+                <span class="tag tag-sm">Linux/Ubuntu</span>
+                <span class="tag tag-sm">Windows</span>
+                <span class="tag tag-sm">Hardware Troubleshooting</span>
+                <span class="tag tag-sm">Oracle VirtualBox</span>
+                <span class="tag tag-sm">VMware Workstation Pro</span>
+                <span class="tag tag-sm">StarDesk</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span class="accordion-title">Full-Stack Development</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+              <p>Gained hands-on through leading my capstone team, with AI-assisted development tools
+              filling the gaps in my experience.</p>
+              <div class="tag-row">
+                <span class="tag tag-sm">React</span>
+                <span class="tag tag-sm">Node.js</span>
+                <span class="tag tag-sm">Express</span>
+                <span class="tag tag-sm">PostgreSQL</span>
+                <span class="tag tag-sm">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span class="accordion-title">Tools &amp; Workflow</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+              <p>Tools I reach for when I'm tinkering, whether that's poking at a game mod or cheat for
+              fun, or recreating someone else's project from GitHub, not a daily habit.</p>
+              <div class="tag-row">
+                <span class="tag tag-sm">Git</span>
+                <span class="tag tag-sm">GitHub</span>
+                <span class="tag tag-sm">Devin IDE</span>
+                <span class="tag tag-sm">Antigravity IDE</span>
+                <span class="tag tag-sm">Claude</span>
+                <span class="tag tag-sm">DeepSeek</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="path" class="section path-section">
+      <span class="watermark-text reveal">PATH</span>
+      <div class="container">
+        <p class="section-eyebrow reveal">/Education &amp; Certifications</p>
+        <h2 class="section-title reveal">The Path So Far</h2>
+
+        <div class="work-filters filter-group reveal" data-target=".timeline-row" data-limit="5">
+          <button class="filter-tab active" data-filter="all">All</button>
+          <button class="filter-tab" data-filter="education">Education</button>
+          <button class="filter-tab" data-filter="certification">Certifications</button>
+        </div>
+
+        <div class="timeline-card reveal">
+          <div class="timeline-card-header">
+            <span>Currently pursuing BSIT</span>
+            <span class="timeline-badge" id="timelineBadge">7 Milestones</span>
+          </div>
+
+          <div class="timeline-row" data-category="education">
+            <div>
+              <h3>BS Information Technology</h3>
+              <p class="timeline-sub">Dalubhasaang Politekniko ng Lungsod ng Baliwag, Institute of Information Technology and Innovation</p>
+            </div>
+            <span class="timeline-date">Expected 2026</span>
+          </div>
+
+          <div class="timeline-row" data-category="certification">
+            <div>
+              <h3><a href="assets/certificates/basic-web-development-workshop-zuitt.pdf" target="_blank" rel="noopener">Basic Web Development Workshop</a></h3>
+              <p class="timeline-sub">Zuitt</p>
+            </div>
+            <span class="timeline-date">Nov 2024</span>
+          </div>
+
+          <div class="timeline-row" data-category="certification">
+            <div>
+              <h3><a href="assets/certificates/getting-started-with-cisco-packet-tracer.pdf" target="_blank" rel="noopener">Getting Started with Cisco Packet Tracer</a></h3>
+              <p class="timeline-sub">Cisco Networking Academy</p>
+            </div>
+            <span class="timeline-date">Feb 2026</span>
+          </div>
+
+          <div class="timeline-row" data-category="certification">
+            <div>
+              <h3><a href="assets/certificates/exploring-networking-with-cisco-packet-tracer.pdf" target="_blank" rel="noopener">Exploring Networking with Cisco Packet Tracer</a></h3>
+              <p class="timeline-sub">Cisco Networking Academy</p>
+            </div>
+            <span class="timeline-date">Feb 2026</span>
+          </div>
+
+          <div class="timeline-row" data-category="certification">
+            <div>
+              <h3><a href="assets/certificates/exploring-iot-with-cisco-packet-tracer.pdf" target="_blank" rel="noopener">Exploring Internet of Things with Cisco Packet Tracer</a></h3>
+              <p class="timeline-sub">Cisco Networking Academy</p>
+            </div>
+            <span class="timeline-date">Feb 2026</span>
+          </div>
+
+          <div class="timeline-row" data-category="certification">
+            <div>
+              <h3><a href="assets/certificates/computer-hardware-basics.pdf" target="_blank" rel="noopener">Computer Hardware Basics</a></h3>
+              <p class="timeline-sub">Cisco Networking Academy</p>
+            </div>
+            <span class="timeline-date">Feb 2026</span>
+          </div>
+
+          <div class="timeline-row" data-category="education">
+            <div>
+              <h3>Secondary Education</h3>
+              <p class="timeline-sub">Pres. Diosdado P. Macapagal Memorial High School</p>
+            </div>
+            <span class="timeline-date">&mdash;</span>
+          </div>
+        </div>
+
+        <button class="show-more-btn reveal" id="timelineShowMore" data-show-more-for=".timeline-row">Show More</button>
+      </div>
+    </section>
+
+    <section id="contact" class="section cta-section">
+      <div class="container">
+        <span class="status-pill reveal"><span class="status-dot"></span>Available for Internship</span>
+        <h2 class="cta-heading reveal">I'm Ready For An Internship</h2>
+        <p class="cta-text reveal">
+          I'm looking for an internship, ideally one that builds toward a career in networking and
+          systems administration, but I'm open to any related opportunity to learn and grow. Grab my
+          CV, or send me a message below.
+        </p>
+        <div class="hero-actions reveal cta-actions">
+          <a href="assets/Jaravata_CV_updated.pdf" class="btn btn-primary" download="Jaravata_CV_updated.pdf">Download CV</a>
+        </div>
+
+        <div class="contact-grid reveal">
+          <form class="glass-card contact-form" id="contactForm" action="https://formspree.io/f/xqpanwze" method="POST">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <input type="hidden" name="_subject" value="New message from portfolio contact form" />
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-note" id="formNote"></p>
+          </form>
+
+          <div class="glass-card contact-direct">
+            <h3>Direct Contact</h3>
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mjaravata.work@gmail.com" target="_blank" rel="noopener" class="contact-link">mjaravata.work@gmail.com</a>
+            <a href="tel:+639308878085" class="contact-link">0930-887-8085</a>
+            <a href="https://github.com/cdwthmstr" target="_blank" rel="noopener" class="contact-link">github.com/cdwthmstr</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-social">
+        <a href="https://github.com/cdwthmstr" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mjaravata.work@gmail.com" target="_blank" rel="noopener">Email</a>
+      </div>
+      <p>&copy; <span id="year"></span> Master Guilliver F. Jaravata</p>
+    </div>
+  </footer>
+
+  <div class="team-modal" id="teamModal">
+    <div class="team-modal-inner">
+      <button class="team-modal-close" id="teamModalClose" aria-label="Close">&times;</button>
+      <h3 class="team-modal-title">Team ERROR 404</h3>
+      <p class="team-modal-sub">BSIT Capstone Project &middot; Dalubhasaang Politekniko ng Lungsod ng Baliwag</p>
+
+      <h4 class="team-modal-section">Meet the Team</h4>
+      <div class="team-member-grid">
+        <button class="screenshot-thumb team-member-thumb" data-full="assets/images/team/member-master-jaravata.png">
+          <img src="assets/images/team/member-master-jaravata.png" alt="Master Jaravata" loading="lazy" />
+          <span>Master Jaravata<small>Full-Stack Developer, UI/UX &amp; Systems Analyst</small></span>
+        </button>
+        <button class="screenshot-thumb team-member-thumb" data-full="assets/images/team/member-james-villanueva.png">
+          <img src="assets/images/team/member-james-villanueva.png" alt="James Villanueva" loading="lazy" />
+          <span>James Villanueva<small>Project Manager</small></span>
+        </button>
+        <button class="screenshot-thumb team-member-thumb" data-full="assets/images/team/member-jerwin-zafra.png">
+          <img src="assets/images/team/member-jerwin-zafra.png" alt="Jerwin Zafra" loading="lazy" />
+          <span>Jerwin Zafra<small>Front-End Developer</small></span>
+        </button>
+        <button class="screenshot-thumb team-member-thumb member-inactive" data-full="assets/images/team/member-reymar-ballon.png">
+          <img src="assets/images/team/member-reymar-ballon.png" alt="Reymar Ballon" loading="lazy" />
+          <span><span class="member-redacted">Reymar Ballon</span><small><span class="role-blank-line"></span></small></span>
+        </button>
+        <button class="screenshot-thumb team-member-thumb member-inactive" data-full="assets/images/team/member-dante-gabriel.png">
+          <img src="assets/images/team/member-dante-gabriel.png" alt="Dante Gabriel" loading="lazy" />
+          <span><span class="member-redacted">Dante Gabriel</span><small><span class="role-blank-line"></span></small></span>
+        </button>
+        <button class="screenshot-thumb team-member-thumb member-inactive" data-full="assets/images/team/member-mhelmar-lovendino.png">
+          <img src="assets/images/team/member-mhelmar-lovendino.png" alt="Mhelmar Lovendino" loading="lazy" />
+          <span><span class="member-redacted">Mhelmar Lovendino</span><small><span class="role-blank-line"></span></small></span>
+        </button>
+      </div>
+
+      <h4 class="team-modal-section">Pre-Oral Defense</h4>
+      <div class="team-photo-grid">
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/pre-oral-1.jpg">
+          <img src="assets/images/team/pre-oral-1.jpg" alt="Pre-oral defense" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/pre-oral-2.jpg">
+          <img src="assets/images/team/pre-oral-2.jpg" alt="Pre-oral defense" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/pre-oral-3.jpg">
+          <img src="assets/images/team/pre-oral-3.jpg" alt="Pre-oral defense" loading="lazy" />
+        </button>
+      </div>
+
+      <h4 class="team-modal-section">Final Defense</h4>
+      <div class="team-photo-grid">
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/final-defense-1.jpg">
+          <img src="assets/images/team/final-defense-1.jpg" alt="Final defense" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/final-defense-2.jpg">
+          <img src="assets/images/team/final-defense-2.jpg" alt="Final defense" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/final-defense-3.jpg">
+          <img src="assets/images/team/final-defense-3.jpg" alt="Final defense" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/final-defense-4.jpg">
+          <img src="assets/images/team/final-defense-4.jpg" alt="Final defense" loading="lazy" />
+        </button>
+      </div>
+
+      <h4 class="team-modal-section">Client Meeting</h4>
+      <div class="team-photo-grid">
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/client-meeting-2.jpg">
+          <img src="assets/images/team/client-meeting-2.jpg" alt="Client meeting" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/client-meeting-1.jpg">
+          <img src="assets/images/team/client-meeting-1.jpg" alt="Client meeting" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/client-meeting-3.jpg">
+          <img src="assets/images/team/client-meeting-3.jpg" alt="Client meeting" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/client-meeting-4.jpg">
+          <img src="assets/images/team/client-meeting-4.jpg" alt="Client meeting" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/client-meeting-5.jpg">
+          <img src="assets/images/team/client-meeting-5.jpg" alt="Client meeting" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/client-meeting-6.jpg">
+          <img src="assets/images/team/client-meeting-6.jpg" alt="Client meeting" loading="lazy" />
+        </button>
+      </div>
+
+      <h4 class="team-modal-section">Software Acceptance</h4>
+      <div class="team-photo-grid">
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/software-acceptance-1.jpg">
+          <img src="assets/images/team/software-acceptance-1.jpg" alt="Software acceptance" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/software-acceptance-2.jpg">
+          <img src="assets/images/team/software-acceptance-2.jpg" alt="Software acceptance" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/software-acceptance-3.jpg">
+          <img src="assets/images/team/software-acceptance-3.jpg" alt="Software acceptance" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/software-acceptance-4.jpg">
+          <img src="assets/images/team/software-acceptance-4.jpg" alt="Software acceptance" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/software-acceptance-5.jpg">
+          <img src="assets/images/team/software-acceptance-5.jpg" alt="Software acceptance" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/software-acceptance-6.jpg">
+          <img src="assets/images/team/software-acceptance-6.jpg" alt="Software acceptance" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/software-acceptance-7.jpg">
+          <img src="assets/images/team/software-acceptance-7.jpg" alt="Software acceptance" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/software-acceptance-8.jpg">
+          <img src="assets/images/team/software-acceptance-8.jpg" alt="Software acceptance" loading="lazy" />
+        </button>
+        <button class="screenshot-thumb team-photo-thumb" data-full="assets/images/team/software-acceptance-9.jpg">
+          <img src="assets/images/team/software-acceptance-9.jpg" alt="Software acceptance" loading="lazy" />
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <img src="" alt="" id="lightboxImg" />
+    <video id="lightboxVideo" controls playsinline></video>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
